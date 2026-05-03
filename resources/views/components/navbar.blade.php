@@ -10,10 +10,13 @@
                         <a class="nav-link" aria-current="page" href="{{route('homepage')}}">HOME</a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link" href="{{route('news')}}">NEWS</a>
+                        <a class="nav-link" href="{{route('aboutus')}}">ABOUT US</a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link" href="{{route('aboutus')}}">ABOUT US</a>
+                        <a class="nav-link" href="{{route('create.articles')}}">SCRIVI/ARTICOLO</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="{{route('articles')}}">ARTICOLI</a>
                     </li>
                     <li class="nav-item">
                         <a class="nav-link" href="{{route('contattaci')}}">CONTATTACI</a>

@@ -18,16 +18,16 @@
 
     <!-- section articoli -->
     <section class="container-fluid">
-        <h1 class="article-custom">NEWS</h1>
+        <h1 class="evento-custom">EVENTI</h1>
         <!-- articoli row -->
          <div class="row">
-            @foreach($articoli as $articolo)
-                  <x-newsarticle
-                    titolo="{!!$articolo['titolo']!!}"
-                    sottotitolo="{{$articolo['sottotitolo']}}"
-                    id="{{$articolo['id']}}"
-                    testo="{{$articolo['testo']}}">
-                </x-newsarticle>
+            @foreach($eventi as $evento)
+                  <x-eventohomepage
+                    titolo="{!!$evento['titolo']!!}"
+                    sottotitolo="{{$evento['sottotitolo']}}"
+                    id="{{$evento['id']}}"
+                    testo="{{\Illuminate\Support\Str::limit($evento['testo'], 400)}}">
+                  </x-eventohomepage>
             @endforeach
             <div class="linea"></div>
          </div>

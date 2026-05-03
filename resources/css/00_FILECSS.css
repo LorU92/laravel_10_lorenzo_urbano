@@ -212,7 +212,7 @@ a{
 }
 
 /* News */
-.article-custom{
+.evento-custom{
     font-family: "Google Sans Flex", sans-serif;
     font-size: 4vw;
     font-weight: 600;
@@ -228,24 +228,24 @@ a{
     margin: 2% 0% 2% 0%;
 }
 
-.articletitle-custom{
+.eventotitle-custom{
     padding: 2% 0% 2% 4%;
 }
-.titlearticle{
+.titleevento{
     font-family: "Google Sans Flex", sans-serif;
     font-size: 3vw;
     font-weight: 600;
     color: var(--black);
 }
 
-.sottotitlearticle{
+.sottotitleevento{
     font-family: "Google Sans Flex", sans-serif;
     font-size: 1vw;
     font-weight: 400;
     color: var(--black);
 }
 
-.articletext-custom{
+.eventotext-custom{
     font-family: "Google Sans Flex", sans-serif;
     font-size: 1vw;
     font-weight: 400;
@@ -287,17 +287,17 @@ h4{
         padding:0px 80px 0px 70px;
         margin: 0px;
     }
-    .article-custom{
+    .evento-custom{
         font-size: 6vw;
         padding: 20px 0px 0px 0px;
     }
-    .titlearticle{
+    .titleevento{
         font-size: 5vw;
     }
-    .sottotitlearticle{
+    .sottotitleevento{
         font-size: 2vw;
     }
-    .articletext-custom{
+    .eventotext-custom{
         font-size: 2vw;
         padding: 0% 4% 0% 4%;
     }

@@ -1,4 +1,4 @@
-     <footer class="cointainer-fluid">
+<footer class="cointainer-fluid">
         <div class="row footer-row">
             <div class="col-12 col-md-6">
                  <div class="footer-title">artissima!</div>

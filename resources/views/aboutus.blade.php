@@ -10,16 +10,13 @@
     </div>
     <!-- abut us titolo -->
     <section class="container-fluid">
-        <h1 class="article-custom">ABOUT US</h1>
+        <h1 class="evento-custom">ABOUT US</h1>
         <div class="linea"></div>
         <!-- about us row -->
         <div class="row">
               @foreach( $persone as $persona )
                 <x-aboutperson
-                name="{{$persona['name']}}"
-                surname="{{$persona['surname']}}"
-                id="{{$persona['id']}}"
-                descrizione="{{$persona['descrizione']}}">      
+                :persona="$persona">
                 </x-aboutperson>
               @endforeach
         </div>

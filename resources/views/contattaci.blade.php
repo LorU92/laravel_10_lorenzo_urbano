@@ -9,8 +9,20 @@
         </div>
     </div>
     <!-- abut us titolo -->
+
+    <!-- codice per mostrare errori di validazioni -->
+    @if ($errors->any())
+    <div class="alert alert-danger">
+        <ul>
+            @foreach ($errors->all() as $error)
+            <li>{{ $error }}</li>
+            @endforeach
+        </ul>
+    </div>
+    @endif
+    
     <section class="container-fluid">
-        <h1 class="article-custom">CONTATTACI</h1>
+        <h1 class="evento-custom">CONTATTACI</h1>
         <div class="linea"></div>
         <!-- contattaci -->
         <div class="row justify-content-center">

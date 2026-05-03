@@ -42,7 +42,7 @@ class aboutusController extends Controller{
         foreach ($this->arrayAboutus as $persona) {
             if ($_idPersona == $persona['id']) {
                 // fammi vedere la vista che si porta con se il parametro (ovvero il singolo dato dell'array quindi $persona dell'array)
-                return view('chisiamo.personaAbout', ['aboutPersona'=>$persona]);
+                return view('chisiamo.personaAbout', ['persona'=>$persona]);
             }
         }
     }

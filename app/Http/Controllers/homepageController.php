@@ -6,7 +6,7 @@ use Illuminate\Http\Request;
 
 class homepageController extends Controller{
 
-    public $arrayArticoli=[
+    public $arrayEventi=[
         ['id'=>1, 
         'titolo'=>"Gli eredi dei pittori </br> dell'800.", 
         'sottotitolo'=>'PALAZZO REALE, MILANO', 
@@ -24,19 +24,15 @@ class homepageController extends Controller{
     ];
 
     public function homepage() {
-        return view('homepage', ['articoli'=>$this->arrayArticoli]); 
+        return view('homepage', ['eventi'=>$this->arrayEventi]); 
     }
 
-    public function news() {
-        return view('news', ['articoli'=>$this->arrayArticoli]); 
-    }
-
-    public function articoliCompleti($_idArticoli){
+    public function eventiCompleti($_idEvento){
         // per estrapolare al click del bottone solo i dati delL'articolo di cui ho cliccato il bottone
-        foreach ($this->arrayArticoli as $articolo) {
-            if ($_idArticoli == $articolo['id']) {
+        foreach ($this->arrayEventi as $evento) {
+            if ($_idEvento == $evento['id']) {
                 // fammi vedere la vista che si porta con se il parametro (ovvero il singolo dato dell'array quindi $articolo dell'array)
-                return view('articoli.articolo', ['articolo'=>$articolo]);
+                return view('eventi.evento', ['evento'=>$evento]);
             }
         }
     }
