@@ -1,0 +1,16 @@
+<?php
+
+namespace App\Models;
+
+use Illuminate\Database\Eloquent\Model;
+
+class Contact extends Model
+{
+    // questa proprietà protetta definisce i campi del mio modello
+    protected $fillable = [
+        // denominazione uguale alla descrizione delle colonne della tabella del database di riferimento non al 'name' del form
+        'name',
+        'email',
+        'message'
+    ];
+}

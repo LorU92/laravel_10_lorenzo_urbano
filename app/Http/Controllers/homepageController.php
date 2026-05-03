@@ -32,7 +32,7 @@ class homepageController extends Controller{
     }
 
     public function articoliCompleti($_idArticoli){
-        // per estrapolare al click del bottone solo i dati dello studente di cui ho cliccato il bottone
+        // per estrapolare al click del bottone solo i dati delL'articolo di cui ho cliccato il bottone
         foreach ($this->arrayArticoli as $articolo) {
             if ($_idArticoli == $articolo['id']) {
                 // fammi vedere la vista che si porta con se il parametro (ovvero il singolo dato dell'array quindi $articolo dell'array)
