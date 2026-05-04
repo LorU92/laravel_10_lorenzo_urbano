@@ -11,7 +11,7 @@ use App\Http\Controllers\articleController;
 Route::get('/', [homepageController::class, 'homepage'])->name('homepage');
 Route::get('/aboutus', [aboutusController::class, 'aboutus'])->name('aboutus');
 Route::get('/contattaci', [contactController::class, 'contattaci'])->name('contattaci');
-Route::get('/create.articles', [articleController::class, 'createArticles'])->name('create.articles');
+Route::get('/create.articles', [articleController::class, 'createArticles'])->name('create.articles')->Middleware('auth');
 Route::get('/articles', [articleController::class, 'articlespage'])->name('articles');
 
 // ROTTA THANK YOU CONTATTI
@@ -19,7 +19,7 @@ Route::get('/thank-you', [contactController::class, 'thankYou'])->name('thankyou
 // ROTTA DI RICHIESTA UTENTE POST
 Route::post('/contattaci', [contactController::class, 'submit'])->name('contact.submit');
 // ROTTA DI RICHIESTA ARTICOLO POST
-Route::post('/articles', [articleController::class, 'submitArticle'])->name('article.submit');
+Route::post('/articles', [articleController::class, 'submitArticle'])->name('article.submit')->Middleware('auth');
 
 // ROTTE PARAMETRICHE
 Route::get('/aboutus/{_idPersona}', [aboutusController::class, 'chisiamoPersone'])->name('chisiamoPersona');

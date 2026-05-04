@@ -10,17 +10,43 @@
                         <a class="nav-link" aria-current="page" href="{{route('homepage')}}">HOME</a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link" href="{{route('aboutus')}}">ABOUT US</a>
+                        <a class="nav-link" href="{{route('articles')}}">ARTICOLI</a>
+                    </li>
+                    @auth
+                    {{--far comparire un tasto in cui si visualizza il nome dell'utente loggato --}}
+                    {{--  mb_strtoupper() - TESTO IN MAIUSCOLO --}}
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">CIAO {{mb_strtoupper(Auth::user()->name)}}</a>
                     </li>
                     <li class="nav-item">
                         <a class="nav-link" href="{{route('create.articles')}}">SCRIVI/ARTICOLO</a>
                     </li>
+                    @endauth
                     <li class="nav-item">
-                        <a class="nav-link" href="{{route('articles')}}">ARTICOLI</a>
+                        <a class="nav-link" href="{{route('aboutus')}}">ABOUT US</a>
                     </li>
                     <li class="nav-item">
                         <a class="nav-link" href="{{route('contattaci')}}">CONTATTACI</a>
+                    @guest
                     </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="{{route('register')}}">REGISTRATI</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="{{route('login')}}">LOGIN</a>
+                    </li>
+                    @endguest
+                    @auth
+                    <li class="nav-item">
+                        {{-- tag può fare rotte di solo get --}}
+                        {{-- tag form può fare rotte post --}}
+                        <form 
+                        action="{{route('logout')}}"
+                        method="POST">
+                            <button type="submit" class="nav-link" >LOGOUT</button>
+                        </form>
+                    </li>
+                    @endauth
                 </ul>
             </div>
         </div>
